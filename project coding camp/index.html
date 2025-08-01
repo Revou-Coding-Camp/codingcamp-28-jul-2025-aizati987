@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Company Profile</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  
+
+  <!-- Navbar -->
+  <nav>
+  <div class="nav-container">
+    <div class="nav-left">
+      <ul>
+        <a class="border rounded-[10px] px-4 py-2 bg-blue-500 text-white hover:bg-blue-600" href="#home">Home</a>
+        <a class="border rounded-[10px] px-4 py-2 bg-blue-500 text-white hover:bg-blue-600" href="#profile">Our Profile</a>
+        <a class="border rounded-[10px] px-4 py-2 bg-blue-500 text-white hover:bg-blue-600" href="#contact">Message Us</a>
+    </div>
+    <div class="nav-right">
+      <img src="logo.png.jpg" alt="Company Logo" width="50" height="50"/>
+
+    </div>
+  </div>
+  </nav>
+  <!-- Home Section -->
+  <sectionc class="p-[16px]" id="home">
+    <h1>Hi <span id="userName">Name</span>, Welcome To Website</h1>
+  </section>
+
+  <!-- Profile Section -->
+  <section id="profile">
+    <h3>About the Company</h3>
+    <p>Learning support program aimed at advancing national intelligence</p>
+
+    <h4>Vision and Mission</h4>
+    <ul>
+      <li>Vision: To insipire and empower students to build a brighter future for the nation</li>
+      <li>Mission: Provide quality tutoring for all students</li>
+      
+    </ul>
+
+    <h2>Our Headquarter</h2>
+<div class="locations">
+  <div class="location-box">
+    <img src="surabaya.jpeg" alt="Surabaya" class="location-img" />
+    <p>Surabaya</p>
+  </div>
+  <div class="location-box">
+    <img src="semarang.jpeg" alt="Semarang" class="location-img" />
+    <p>Semarang</p>
+  </div>
+  <div class="location-box">
+    <img src="jakarta.png" alt="Jakarta" class="location-img" />
+    <p>Jakarta</p>
+  </div>
+  <div class="location-box">
+    <img src="bandung.jpeg" alt="Jakarta" class="location-img" />
+    <p>Bandung</p>
+</div>
+<!--tambahkan pemisah-->
+<hr class="divider">
+  <!-- Contact Section -->
+  <!-- Contact Section -->
+<section id="contact">
+  <h2>Message Us</h2>
+  <form id="contactForm">
+    <label for="name">Name:</label><br />
+    <input type="text" id="name" required /><br />
+
+    <label for="birthdate">Tanggal Lahir:</label><br />
+    <input type="date" id="birthdate" required /><br />
+
+    <label for="gender">Jenis Kelamin:</label><br />
+    <select id="gender" required>
+      <option value="">Pilih</option>
+      <option value="Laki-laki">Laki-laki</option>
+      <option value="Perempuan">Perempuan</option>
+    </select><br />
+
+    <label for="message">Message:</label><br />
+    <textarea id="message" required></textarea><br />
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <div id="output"></div>
+  <p id="error-message" style="color:red;"></p>
+</section>
+  <footer>
+    <p id="time"></p>
+    <p>Created by Belajar.Giat </p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
